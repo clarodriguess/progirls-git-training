@@ -33,6 +33,14 @@ Exemplo:
 - **No projeto quero**: Aprender e crescer com mulheres maravilhosas que se tornem amigas.
 - **Fato curioso**: Sou gateira e tenho dois gatos, o Jorge e a Antônia, além disso, estou em transição de carreira e sou redatora há 14 anos.
 
+## Clarisse Rodrigues
+
+- **Área de interesse**: Desenvolvimento Full Stack
+- **Linguagem principal**: JavaScript
+- **No projeto quero**: Trocar conhecimentos, evoluir profissionalmente, construir amizades e fortalecer a presença feminina na tecnologia
+- **Fato curioso**: Sou ciclista e amo ir a shows e exposições sempre que posso. 
+
+
 ---
 
 ## 🔥 Desafio Extra
